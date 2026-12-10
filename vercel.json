@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "mkdir -p dist && cp index.html instrucciones.html calles.js alturas.js mapa.js direcciones.js dist/",
+  "outputDirectory": "dist"
+}

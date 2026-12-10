@@ -5,9 +5,19 @@
 <title>Perímetro reproducible · CABA</title>
 <style>
 *{box-sizing:border-box}body{max-width:900px;margin:auto;padding:24px;color:#162e3b;font:16px/1.45 system-ui,sans-serif}h1{font-family:Georgia,serif;font-weight:normal;margin:0}form{display:flex;align-items:end;flex-wrap:wrap;gap:12px;margin:16px 0}label{display:grid;gap:4px}input,button{font:inherit;padding:8px;border:1px solid #526571;border-radius:4px}button{background:#164f54;color:white;cursor:pointer}svg{display:block;width:100%;background:#fff;border:1px solid #a9b4ba}footer{font-size:13px}#details{font-weight:bold}#error{color:#932f16}@page{size:A4 portrait;margin:14mm}@media print{body{padding:0}form,.instructions,button{display:none}h1{font-size:22pt}svg{max-height:180mm}footer{font-size:9pt}}
+[hidden]{display:none!important}.lookup{background:#f2f5f3;padding:1rem;border-left:4px solid #176462}.lookup h2{margin:0;font-size:1.1rem}.lookup input{width:min(23rem,100%)}:focus-visible{outline:3px solid #ac5100;outline-offset:3px}.pending :is(#map,#details,#error,footer){display:none}#invalid-sheet{padding:1rem;border:2px solid #833e28;overflow-wrap:anywhere}#invalid-sheet h2{font: bold 1.45rem Georgia,serif}.lookup form{margin-bottom:0}button:disabled{opacity:.5}#address-result{font-weight:bold}@media print{.lookup,nav{display:none}body:has(#invalid-sheet:not([hidden]))>*:not(#invalid-sheet){display:none!important}#invalid-sheet{margin-top:30mm}}
 </style>
 <h1>Perímetro reproducible</h1>
-<p class="instructions">Ingresá un centro en coordenadas decimales y un radio en metros. El ejemplo inicial está cerca del Obelisco.</p>
+<nav><a href="instrucciones.html">Instrucciones sin terminal</a></nav>
+<section class="lookup" aria-labelledby="lookup-title">
+<h2 id="lookup-title">SOLO VALIDO CON CALLES EXISTENTES</h2>
+<p>Hasta el mapa tiene sus límites. Pegá una calle de CABA y su altura. Si la búsqueda falla, se abre la impresión de una hoja de error.</p>
+<form id="address-form"><label>Calle o avenida y altura<input id="address" maxlength="160" placeholder="Av. Corrientes 1234" aria-describedby="search-status"></label><button>Buscar dirección</button></form>
+<p id="search-status" role="status"></p></section>
+<section id="invalid-sheet" hidden role="alert"><h2>TU ÚNICA INSTRUCCIÓN ERA PEGAR BIEN UNA DIRECCIÓN Y NI ESO PUDISTE HACER BIEN?</h2>
+<p>Dirección ingresada: <strong id="attempt"></strong></p><p id="reason"></p><button type="button" onclick="window.print()">Imprimir / guardar error en PDF</button></section>
+<p id="address-result" role="status"></p>
+<p class="instructions">También podés usar coordenadas documentadas. Ingresá un centro en coordenadas decimales y un radio en metros. El ejemplo inicial está cerca del Obelisco.</p>
 <form id="controls">
 <label>Latitud<input id="lat" type="number" step="any" min="-34.72" max="-34.51" value="-34.6037" required></label>
 <label>Longitud<input id="lon" type="number" step="any" min="-58.54" max="-58.32" value="-58.3816" required></label>
@@ -18,5 +28,5 @@
 <footer><p>Centro marcado con una cruz. El círculo representa la distancia en línea recta desde el centro, según un modelo esférico de radio 6.371.008,8 m. Plano auxiliar sin interpretación jurídica.</p>
 <p>Callejero del Gobierno de la Ciudad Autónoma de Buenos Aires · Buenos Aires Data, Calles · CC BY 2.5 AR. Cobertura de calles limitada a CABA. Copia local de diciembre de 2026.</p></footer>
 <noscript>Activá JavaScript para dibujar el plano.</noscript>
-<script src="calles.js"></script><script src="mapa.js"></script>
+<script src="calles.js"></script><script src="mapa.js"></script><script src="alturas.js"></script><script src="direcciones.js"></script>
 </html>

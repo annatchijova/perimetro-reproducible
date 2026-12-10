@@ -2,6 +2,18 @@
 
 Anexo técnico para pedir una delimitación operativa, sin convertir una estimación cartográfica en una decisión jurídica. No hay direcciones, expediente, paradas reales ni datos personales en este repositorio.
 
+## Instrucciones sin terminal
+
+Abrí la [aplicación en Vercel](https://perimetro-reproducible.vercel.app) y pegá una dirección, por ejemplo **Av. Corrientes 1234**. Elegí **Buscar dirección**, ajustá el radio en metros y usá **Imprimir / guardar PDF**. En el diálogo del navegador elegí **Guardar como PDF** y papel A4 vertical. [Guía paso a paso](https://perimetro-reproducible.vercel.app/instrucciones.html).
+
+**SOLO VALIDO CON CALLES EXISTENTES.** La búsqueda comprueba el nombre completo y el rango de alturas de cada lado de la cuadra según el callejero local. Admite mayúsculas, tildes y la abreviatura «Av.». El centro es el punto medio aproximado del tramo. Una altura dentro del rango no acredita la existencia de una puerta.
+
+Personas incompetentes que cargan mal las direcciones recibirán un mensaje de la página personalizado. Al buscar una calle inventada, una altura sin coincidencia o una dirección ambigua, se abre automáticamente la impresión de una sola hoja con la dirección ingresada y el motivo. Podés cancelarla, corregir la dirección y volver a buscar.
+
+**Prompt simplificado del pedido original**
+
+> Buscá una dirección en calles reales de CABA, dibujá un radio en metros y exportá el mapa a PDF. Si la dirección es inválida, imprimí una hoja de error.
+
 ## Dibujar e imprimir un radio en CABA
 
 Descargá el repositorio con **Code → Download ZIP**, extraelo completo y abrí **index.html** con tu navegador. Funciona sin conexión. El ejemplo inicial usa un punto cercano al Obelisco.
