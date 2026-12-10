@@ -36,4 +36,10 @@ python3 -m venv .venv
 
 ## 数据和许可
 
-代码采用 [MIT 许可证](LICENSE)。街道数据来自布宜诺斯艾利斯自治市政府的 [Buenos Aires Data 街道数据集](https://data.buenosaires.gob.ar/dataset/calles)，采用 [CC BY 2.5 Argentina 许可证](https://creativecommons.org/licenses/by/2.5/ar/)。
+MIT 是一种自由软件许可证。你可以使用、复制、修改和分发代码，包括用于商业目的。代码的副本或实质性部分须保留版权声明和许可声明。软件按原样提供，不附带担保。[MIT 许可证全文](LICENSE)。
+
+如果不喜欢地图的配色，你可以修改自己的副本，也可以请 AI 帮忙。用取色器选好颜色，复制准确的 HEX 色值，再用它替换下面示例中的色值。[HTML 取色器（西班牙语）](https://htmlcolorcodes.com/es/)。
+
+> 请把我的地图副本中圆形边界的颜色改为 `#CC5500`。
+
+街道数据来自布宜诺斯艾利斯自治市政府的 [Buenos Aires Data 街道数据集](https://data.buenosaires.gob.ar/dataset/calles)，采用 [CC BY 2.5 Argentina 许可证](https://creativecommons.org/licenses/by/2.5/ar/)。

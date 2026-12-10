@@ -26,7 +26,17 @@ Descargá el repositorio con **Code → Download ZIP**, extraelo completo y abr�
 
 Podés abrir directamente el [plano de ejemplo de 500 m](ejemplo-caba.pdf). La herramienta mide desde un punto en línea recta sobre un modelo esférico aproximado. Para repetir el dibujo, usá la misma versión del repositorio, el centro y el radio impresos. El archivo PDF puede variar entre navegadores.
 
-El código tiene [licencia MIT](LICENSE). El mapa incluye una copia del callejero del Gobierno de la Ciudad Autónoma de Buenos Aires, con nombres y coordenadas redondeadas a seis decimales. Los datos se distribuyen bajo su propia licencia. [Fuente: Buenos Aires Data, Calles](https://data.buenosaires.gob.ar/dataset/calles) · [CC BY 2.5 Argentina](https://creativecommons.org/licenses/by/2.5/ar/).
+## Licencia y colores
+
+La MIT es una licencia de software libre. Podés usar, copiar, modificar y distribuir el código, incluso comercialmente. Conservá el aviso de autoría y la licencia en las copias o porciones sustanciales del código. El software se entrega sin garantía. [Texto de la licencia MIT](LICENSE).
+
+Si no te gustan los colores, podés cambiarlos en tu copia o pedirle a una IA que lo haga. Elegí el tono y copiá su código HEX exacto. Hasta el color puede quedar por escrito. [Selector de colores HTML](https://htmlcolorcodes.com/es/).
+
+> En mi copia del mapa, cambiá el borde del círculo al color exacto `#CC5500`.
+
+Reemplazá `#CC5500` por el código que elegiste.
+
+El mapa incluye una copia del callejero del Gobierno de la Ciudad Autónoma de Buenos Aires, con nombres y coordenadas redondeadas a seis decimales. Los datos se distribuyen bajo su propia licencia. [Fuente: Buenos Aires Data, Calles](https://data.buenosaires.gob.ar/dataset/calles) · [CC BY 2.5 Argentina](https://creativecommons.org/licenses/by/2.5/ar/).
 
 [README técnico](README-TECNICO.md)
 
