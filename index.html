@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es-AR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perímetro reproducible · CABA</title>
+<style>
+*{box-sizing:border-box}body{max-width:900px;margin:auto;padding:24px;color:#162e3b;font:16px/1.45 system-ui,sans-serif}h1{font-family:Georgia,serif;font-weight:normal;margin:0}form{display:flex;align-items:end;flex-wrap:wrap;gap:12px;margin:16px 0}label{display:grid;gap:4px}input,button{font:inherit;padding:8px;border:1px solid #526571;border-radius:4px}button{background:#164f54;color:white;cursor:pointer}svg{display:block;width:100%;background:#fff;border:1px solid #a9b4ba}footer{font-size:13px}#details{font-weight:bold}#error{color:#932f16}@page{size:A4 portrait;margin:14mm}@media print{body{padding:0}form,.instructions,button{display:none}h1{font-size:22pt}svg{max-height:180mm}footer{font-size:9pt}}
+</style>
+<h1>Perímetro reproducible</h1>
+<p class="instructions">Ingresá un centro en coordenadas decimales y un radio en metros. El ejemplo inicial está cerca del Obelisco.</p>
+<form id="controls">
+<label>Latitud<input id="lat" type="number" step="any" min="-34.72" max="-34.51" value="-34.6037" required></label>
+<label>Longitud<input id="lon" type="number" step="any" min="-58.54" max="-58.32" value="-58.3816" required></label>
+<label>Radio (m)<input id="radius" type="number" min="1" max="100000" step="any" value="500" required></label>
+<button type="button" id="print" disabled>Imprimir / guardar PDF</button></form>
+<p id="error" role="alert"></p><p id="details"></p>
+<svg id="map" viewBox="0 0 800 720" role="img" aria-label="Plano del radio sobre las calles de CABA"></svg>
+<footer><p>Centro marcado con una cruz. El círculo representa la distancia en línea recta desde el centro, según un modelo esférico de radio 6.371.008,8 m. Plano auxiliar sin interpretación jurídica.</p>
+<p>Callejero del Gobierno de la Ciudad Autónoma de Buenos Aires · Buenos Aires Data, Calles · CC BY 2.5 AR. Cobertura de calles limitada a CABA. Copia local de diciembre de 2026.</p></footer>
+<noscript>Activá JavaScript para dibujar el plano.</noscript>
+<script src="calles.js"></script><script src="mapa.js"></script>
+</html>

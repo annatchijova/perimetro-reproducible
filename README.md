@@ -2,6 +2,20 @@
 
 Anexo técnico para pedir una delimitación operativa, sin convertir una estimación cartográfica en una decisión jurídica. No hay direcciones, expediente, paradas reales ni datos personales en este repositorio.
 
+## Dibujar e imprimir un radio en CABA
+
+Descargá el repositorio con **Code → Download ZIP**, extraelo completo y abrí **index.html** con tu navegador. Funciona sin conexión. El ejemplo inicial usa un punto cercano al Obelisco.
+
+1. Ingresá la latitud y la longitud del centro en grados decimales WGS84. Podés copiarlas de tu fuente cartográfica.
+2. Escribí el radio en metros. El círculo se actualiza sobre las calles y la cruz marca el centro. La barra del plano indica la escala.
+3. Elegí **Imprimir / guardar PDF**. Seleccioná papel A4 vertical, desactivá los encabezados y pies del navegador y elegí tu impresora o **Guardar como PDF**.
+
+Podés abrir directamente el [plano de ejemplo de 500 m](ejemplo-caba.pdf). La herramienta mide desde un punto en línea recta sobre un modelo esférico aproximado. Para repetir el dibujo, usá la misma versión del repositorio, el centro y el radio impresos. El archivo PDF puede variar entre navegadores.
+
+El código tiene [licencia MIT](LICENSE). El mapa incluye una copia del callejero del Gobierno de la Ciudad Autónoma de Buenos Aires, con nombres y coordenadas redondeadas a seis decimales. Los datos se distribuyen bajo su propia licencia. [Fuente: Buenos Aires Data, Calles](https://data.buenosaires.gob.ar/dataset/calles) · [CC BY 2.5 Argentina](https://creativecommons.org/licenses/by/2.5/ar/).
+
+[README técnico](README-TECNICO.md)
+
 ## Sin terminal
 Abrí un [PDF ya generado](pedido-de-precision.pdf), o seguí [las instrucciones y el prompt para ChatGPT](SIN-TERMINAL.md). El [PDF de demostración](demostracion-sintetica.pdf) muestra tres puntos ficticios.
 
