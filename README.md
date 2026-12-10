@@ -38,7 +38,7 @@ Reemplazá `#CC5500` por el código que elegiste.
 
 El mapa incluye una copia del callejero del Gobierno de la Ciudad Autónoma de Buenos Aires, con nombres y coordenadas redondeadas a seis decimales. Los datos se distribuyen bajo su propia licencia. [Fuente: Buenos Aires Data, Calles](https://data.buenosaires.gob.ar/dataset/calles) · [CC BY 2.5 Argentina](https://creativecommons.org/licenses/by/2.5/ar/).
 
-[README técnico](README-TECNICO.md)
+[README técnico](README-TECNICO.md) · [Letra de la canción](LETRA.md)
 
 ## Sin terminal
 Abrí un [PDF ya generado](pedido-de-precision.pdf), o seguí [las instrucciones y el prompt para ChatGPT](SIN-TERMINAL.md). El [PDF de demostración](demostracion-sintetica.pdf) muestra tres puntos ficticios.
