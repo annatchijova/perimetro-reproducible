@@ -1,5 +1,7 @@
 # Delimitación reproducible de un radio
 
+[简体中文（使用说明）](README.zh-CN.md)
+
 Anexo técnico para pedir una delimitación operativa, sin convertir una estimación cartográfica en una decisión jurídica. No hay direcciones, expediente, paradas reales ni datos personales en este repositorio.
 
 ## Instrucciones sin terminal
