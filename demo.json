@@ -1,0 +1,11 @@
+{
+  "modo": "demo",
+  "radio_m": 500,
+  "centro": {"lat": 0, "lon": 0, "incertidumbre_m": 5, "fuente": "Centro sintético (0,0)"},
+  "margen_modelo_m": 5,
+  "puntos": [
+    {"nombre": "Parada A (ficticia)", "lat": 0, "lon": 0.0027, "incertidumbre_m": 5, "fuente": "Dato sintético"},
+    {"nombre": "Parada B (ficticia)", "lat": 0, "lon": 0.0045, "incertidumbre_m": 5, "fuente": "Dato sintético"},
+    {"nombre": "Parada C (ficticia)", "lat": 0, "lon": 0.0063, "incertidumbre_m": 5, "fuente": "Dato sintético"}
+  ]
+}

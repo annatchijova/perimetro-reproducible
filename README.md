@@ -1,0 +1,23 @@
+# Delimitación reproducible de un radio
+
+Anexo técnico para pedir una delimitación operativa, sin convertir una estimación cartográfica en una decisión jurídica. No hay direcciones, expediente, paradas reales ni datos personales en este repositorio.
+
+## Sin terminal
+Abrí un [PDF ya generado](pedido-de-precision.pdf), o seguí [las instrucciones y el prompt para ChatGPT](SIN-TERMINAL.md). El [PDF de demostración](demostracion-sintetica.pdf) muestra tres puntos ficticios.
+
+## Con terminal (Linux)
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python perimetro.py pedido.json --pdf pedido-de-precision.pdf --json pedido-resultado.json
+.venv/bin/python perimetro.py demo.json --pdf demostracion-sintetica.pdf --json demo-resultado.json
+.venv/bin/python -m unittest -v
+```
+
+## Qué mide y qué no mide
+- Coordenadas WGS84 explícitas; Haversine con un radio terrestre de 6.371.008,8 m, como **modelo esférico aproximado**, no como criterio oficial. Sin geocodificación, consultas de red ni distancias por calles.
+- Para una ubicación concreta se comparan los metros antes de redondear. Con un margen declarado (incertidumbre del centro + incertidumbre del punto + margen del modelo), solo se etiqueta interior/exterior *hipotético* si el intervalo completo queda de un lado. Si falta el margen o el intervalo toca el límite, **ABSTAIN**. El margen no se valida ni certifica. El alcance jurídico siempre queda en ABSTAIN.
+- Las paradas se pueden evaluar como puntos, pero un punto no representa un recorrido de colectivo. La herramienta no busca rutas ni determina excepciones.
+- Los hashes SHA-256 del JSON de entrada y del script identifican los insumos exactos. No certifican identidades ni el origen de las coordenadas. Las referencias de los puntos quedan en el JSON de salida.
+
+Para un cálculo **privado**, copiá la estructura de demo.json, cambiá modo a privado y reemplazá los datos con coordenadas y fuentes documentadas; dejá la incertidumbre como null si no está documentada. Conservá la entrada y las salidas fuera de Git. Nunca subas a un repositorio público el proveído, el descargo, el archivo de entrada real ni sus resultados.
