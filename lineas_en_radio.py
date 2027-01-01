@@ -24,7 +24,7 @@ las distancias se redondean a metros enteros. El informe no contiene floats:
 un float no tiene forma canonica estable entre plataformas y rompe el sellado.
 
 Uso:
-    python3 lineas_en_radio.py --lat -34.618819 --lon -58.432472 --radio 500 \\
+    python3 lineas_en_radio.py --lat -34.603700 --lon -58.381600 --radio 500 \\
         --fuente CABA:recorrido-colectivos.geojson:2026-12-17 \\
         --fuente Nacional:lineasbusrmbajurisdiccionnacional.geojson:2022-06-15
 
